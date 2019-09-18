@@ -8,7 +8,7 @@ This page contains descriptions of the different models implemented in this pack
 
 ## Numberphile Model
 
-Description TBD. In the mean time watch this video: 
+Description TBD. In the mean time watch [this video from Numberphile](https://www.youtube.com/watch?v=Vv9wpQIGZDw) that inspired the model, and the [follow up video](https://www.youtube.com/watch?v=Zs2M7gWSbTg) with details about the model.
 
 ## Simplified Model
 
