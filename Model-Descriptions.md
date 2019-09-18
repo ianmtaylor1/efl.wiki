@@ -4,6 +4,8 @@ This page contains descriptions of the different models implemented in this pack
 
 ## Symmetric Ordinal Regression (Basic Model)
 
+This is the first model that I wrote and by far the simplest. It involves 22 parameters: 20 representing the strength of each of the 20 teams ($s_i$ for $i=1,\dots,20$)
+
 # Goal Models
 
 ## Numberphile Model
